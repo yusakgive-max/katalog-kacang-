@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kacang Bawang Gurih - Katalog Digital</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body { background-color: #faf7f2; color: #333; display: flex; justify-content: center; padding: 20px; }
+    .card { background: #fff; max-width: 420px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .hero-img { width: 100%; height: 240px; object-fit: cover; background-color: #e6d5b8; display: flex; align-items: center; justify-content: center; color: #7a5c38; font-weight: bold; }
+    .content { padding: 24px; }
+    .badge { background: #fff3cd; color: #856404; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; display: inline-block; margin-bottom: 10px; }
+    h1 { font-size: 22px; margin-bottom: 8px; color: #2c1e16; }
+    p { font-size: 14px; color: #666; line-height: 1.5; margin-bottom: 18px; }
+    .price-box { background: #f8f9fa; padding: 14px; border-radius: 12px; margin-bottom: 20px; border: 1px solid #eee; }
+    .price-item { display: flex; justify-content: space-between; font-size: 14px; padding: 6px 0; border-bottom: 1px dashed #ddd; }
+    .price-item:last-child { border-bottom: none; }
+    .btn-wa { display: block; width: 100%; text-align: center; background: #25d366; color: white; text-decoration: none; padding: 14px; border-radius: 12px; font-weight: bold; font-size: 15px; transition: 0.2s; }
+    .btn-wa:hover { background: #1ebe5d; }
+    .footer { text-align: center; font-size: 11px; color: #999; margin-top: 16px; }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Ganti 'foto-kacang.jpg' dengan nama file foto jepretanmu sendiri -->
+    <img src="kacang-bawang-goreng.jpg" alt="Foto Kacang Bawang" class="hero-img" onerror="this.style.display='none'">
+    
+    <div class="content">
+      <span class="badge">Homemade & Fresh</span>
+      <h1>Kacang Bawang Gurih Renyah</h1>
+      <p>Dibuat dari kacang pilihan dengan bumbu bawang putih asli. Pas banget buat teman belajar, ngemil di kelas, atau stok di rumah.</p>
+      
+      <div class="price-box">
+        <div class="price-item">
+          <span>Kemasan Mini (Satuan)</span>
+          <strong>Rp 2.000</strong>
+        </div>
+        <div class="price-item">
+          <span>Paket Hemat (Isi 3 Bungkus)</span>
+          <strong>Rp 6.000</strong>
+        </div>
+        <div class="price-item">
+          <span>Paket Rame-Rame (Isi 5 Bungkus)</span>
+          <strong>Rp 10.000</strong>
+        </div>
+      </div>
+
+      <!-- Ganti 6281234567890 dengan nomor WA Anda (awalan 62) -->
+      <a href="https://wa.me/6287733036771?text=Halo%20mau%20pesan%20kacangnya%20ka" class="btn-wa">
+        Pesan Sekarang via WhatsApp
+      </a>
+
+      <div class="footer">Web Katalog dibuat dengan HTML & CSS</div>
+    </div>
+  </div>
+
+</body>
+</html>
